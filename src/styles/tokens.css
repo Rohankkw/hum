@@ -1,0 +1,33 @@
+:root {
+  /* Core Architectural Palette */
+  --color-basalt: #141311;
+  --color-basalt-soft: #1d1b18;
+  --color-ivory: #f5f1e8;
+  --color-ivory-muted: #ebe4d5;
+  --color-bronze: #b08d57;
+  --color-bronze-dim: #735830;
+  --color-bronze-hairline: rgba(176, 141, 87, 0.34);
+  --color-stone: #59544d;
+  --color-stone-on-dark: #a39d91;
+  --color-stone-border: #d9d1c2;
+  --color-ink-light: #f6eee1;
+  --color-ink-light-muted: #c8c1b4;
+  --color-ink-dark: #141311;
+  --color-ink-dark-muted: #4b4740;
+  --color-error: #a63a2b;
+  --color-success: #2c6e49;
+
+  /* Typography */
+  --font-display: 'Charis SIL', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Vend Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Motion Curves (from STANDARDS.md) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Durations */
+  --dur-press: 140ms;
+  --dur-ui: 200ms;
+  --dur-drawer: 320ms;
+}

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T15:25:00Z",
+  "title": "Design System: HUM Developers",
+  "extensions": {
+    "colorMeta": {
+      "basalt": {
+        "role": "neutral",
+        "displayName": "Charcoal Basalt",
+        "canonical": "#141311",
+        "tonalRamp": ["#0b0a09", "#141311", "#1d1b18", "#2c2925", "#433f39", "#6d6963", "#a7a299", "#e5e1d8"]
+      },
+      "ivory": {
+        "role": "neutral",
+        "displayName": "Warm Ivory",
+        "canonical": "#f5f1e8",
+        "tonalRamp": ["#2d2922", "#524c41", "#7a7265", "#a49b8c", "#d9d1c2", "#ebe4d5", "#f5f1e8", "#faf8f3"]
+      },
+      "bronze": {
+        "role": "primary",
+        "displayName": "Brushed Bronze",
+        "canonical": "#b08d57",
+        "tonalRamp": ["#2a2012", "#4b391f", "#6d5430", "#8a6c3e", "#b08d57", "#c6a777", "#dcc6a3", "#f1e6d2"]
+      },
+      "stone": {
+        "role": "neutral",
+        "displayName": "Warm Stone Grey",
+        "canonical": "#6d6963",
+        "tonalRamp": ["#191816", "#2f2d2a", "#4b4843", "#6d6963", "#8e8982", "#b3aea7", "#d9d1c2", "#f2efe9"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display Serif (Charis SIL)",
+        "purpose": "Hero thesis and primary page titles."
+      },
+      "headline": {
+        "displayName": "Section Serif (Charis SIL)",
+        "purpose": "Major editorial section headings."
+      },
+      "body": {
+        "displayName": "UI & Body Sans (Vend Sans)",
+        "purpose": "Navigation, descriptions, tabular specs, and enquiry forms."
+      }
+    },
+    "shadows": [
+      {
+        "name": "dropdown-overlay",
+        "value": "0 25px 50px -12px rgba(0, 0, 0, 0.45)",
+        "purpose": "Floating project menu panel over scrolled sections."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Entrances, press feedback, and dropdown transitions."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.77, 0, 0.175, 1)",
+        "purpose": "On-screen structural transitions."
+      },
+      {
+        "name": "ease-drawer",
+        "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "purpose": "Mobile navigation drawer movement."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button (Dark Ground)",
+      "kind": "button",
+      "refersTo": "button-primary-light",
+      "description": "Primary CTA button on charcoal basalt hero and enquiry panels.",
+      "html": "<button class=\"ds-btn-light\">Explore Our Developments</button>",
+      "css": ".ds-btn-light { background: #f5f1e8; color: #141311; border: none; border-radius: 0; padding: 14px 24px; font-family: 'Vend Sans', sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1), background-color 200ms ease; } .ds-btn-light:hover { background: #b08d57; } .ds-btn-light:active { transform: scale(0.97); } .ds-btn-light:focus-visible { outline: 2px solid #b08d57; outline-offset: 2px; }"
+    },
+    {
+      "name": "Primary Button (Ivory Ground)",
+      "kind": "button",
+      "refersTo": "button-primary-dark",
+      "description": "Primary portfolio action button on warm ivory sections.",
+      "html": "<button class=\"ds-btn-dark\">Explore Project</button>",
+      "css": ".ds-btn-dark { background: #141311; color: #f5f1e8; border: none; border-radius: 0; padding: 12px 24px; font-family: 'Vend Sans', sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1), background-color 200ms ease, color 200ms ease; } .ds-btn-dark:hover { background: #b08d57; color: #141311; } .ds-btn-dark:active { transform: scale(0.97); }"
+    },
+    {
+      "name": "Bronze Outlined CTA",
+      "kind": "button",
+      "refersTo": "button-outline-bronze",
+      "description": "Header and secondary action button with brushed bronze border.",
+      "html": "<button class=\"ds-btn-bronze\">Let's Connect</button>",
+      "css": ".ds-btn-bronze { background: transparent; color: #f6eee1; border: 1px solid rgba(176, 141, 87, 0.75); border-radius: 0; padding: 10px 20px; font-family: 'Vend Sans', sans-serif; font-size: 14px; cursor: pointer; transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1), background-color 200ms ease, color 200ms ease, border-color 200ms ease; } .ds-btn-bronze:hover { background: #b08d57; border-color: #b08d57; color: #141311; } .ds-btn-bronze:active { transform: scale(0.97); }"
+    },
+    {
+      "name": "Architectural Input Field",
+      "kind": "input",
+      "refersTo": "input-dark",
+      "description": "Enquiry text input on dark basalt surface.",
+      "html": "<input class=\"ds-input-dark\" type=\"text\" placeholder=\"e.g. Rajesh Kulkarni\" />",
+      "css": ".ds-input-dark { width: 100%; background: #1d1b18; color: #f6eee1; border: 1px solid rgba(176, 141, 87, 0.35); border-radius: 0; padding: 12px 16px; font-family: 'Vend Sans', sans-serif; font-size: 14px; } .ds-input-dark::placeholder { color: #6d6963; } .ds-input-dark:focus { outline: none; border-color: #b08d57; }"
+    },
+    {
+      "name": "Project Specification Row",
+      "kind": "card",
+      "description": "Hairline-ruled row presenting project location and BHK configurations.",
+      "html": "<div class=\"ds-spec-row\"><span class=\"ds-spec-key\">Configurations</span><span class=\"ds-spec-val\">1 BHK · 2 BHK · 3 BHK</span></div>",
+      "css": ".ds-spec-row { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-top: 1px solid #d9d1c2; border-bottom: 1px solid #d9d1c2; background: #f5f1e8; font-family: 'Vend Sans', sans-serif; } .ds-spec-key { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6d6963; } .ds-spec-val { font-size: 14px; font-weight: 500; color: #141311; font-variant-numeric: tabular-nums; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Elevation Curtain & Brass Index",
+    "overview": "HUM Developers' digital system translates contemporary residential architecture into alternating planes of matte charcoal basalt and warm ivory rag paper, joined by fine brushed-bronze rules and sharp rectangular geometry. Rather than presenting real estate listings as generic rounded cards or gradient hero banners, the interface reads like an architectural elevation directory: calm typography, full-bleed dusk and daylight building renders, and disciplined hairline tables that prioritize clarity and trust.",
+    "keyCharacteristics": [
+      "High-contrast band alternation between charcoal basalt (#141311) and warm ivory (#F5F1E8) sections.",
+      "Zero-radius rectangular architectural framing (0px) across buttons, inputs, dropdown menus, and image bays.",
+      "Self-hosted editorial serif (Charis SIL) paired with geometric UI sans (Vend Sans) with tabular numerals for portfolio metrics and plate numbers.",
+      "Single-axis brushed-bronze rules (#B08D57) replacing drop shadows as the primary structural divider."
+    ],
+    "rules": [
+      {
+        "name": "The Alternating Ground Rule",
+        "body": "Major homepage bands alternate strictly between charcoal basalt and warm ivory separated by a bronze or stone rule so scrolling maintains clear structural cadence without card clutter.",
+        "section": "colors"
+      },
+      {
+        "name": "The Restrained Bronze Rule",
+        "body": "Brushed bronze serves exclusively as structural framing, active state emphasis, and precision indicators—never as wide decorative gradients or glowing halos.",
+        "section": "colors"
+      },
+      {
+        "name": "The No-Kicker Rule",
+        "body": "Section headings stand directly on their typographic scale without decorative uppercase eyebrow tags sitting above them.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline Division Rule",
+        "body": "Adjacent surfaces and specification rows separate via 1px stone (#D9D1C2) or translucent bronze rules rather than blurred elevation cards.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do alternate charcoal basalt (#141311) and warm ivory (#F5F1E8) grounds cleanly across full-bleed horizontal sections.",
+      "Do keep corners sharp (0px) and animate strictly via transform, opacity, and clip-path under 300ms for UI controls.",
+      "Do keep unverified project data (prices, possession dates, RERA numbers, travel times) editable and absent until verified."
+    ],
+    "donts": [
+      "Don't add rounded cards, pill buttons, glowing halos, neon hues, or gradient text.",
+      "Don't place small uppercase eyebrow kickers above section headings.",
+      "Don't animate width, height, margin, padding, top, or left, or use transition: all."
+    ]
+  }
+}

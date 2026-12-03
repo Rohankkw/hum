@@ -1,0 +1,143 @@
+{
+  "draft": false,
+  "allowUncovered": true,
+  "regions": [
+    {
+      "id": "brand-monogram",
+      "kind": "chrome",
+      "pixelBox": { "x": 62, "y": 18, "w": 46, "h": 48 },
+      "note": "Minimal geometric architectural H monogram emblem in brushed bronze"
+    },
+    {
+      "id": "brand-name",
+      "kind": "text",
+      "pixelBox": { "x": 114, "y": 24, "w": 108, "h": 44 },
+      "note": "Brand wordmark text: HUM DEVELOPERS in warm ivory"
+    },
+    {
+      "id": "nav-links",
+      "kind": "text",
+      "pixelBox": { "x": 408, "y": 28, "w": 556, "h": 30 },
+      "note": "Horizontal navigation links: Home, About Us, Our Developments, Our Presence, Contact"
+    },
+    {
+      "id": "nav-cta",
+      "kind": "control",
+      "pixelBox": { "x": 1170, "y": 20, "w": 142, "h": 46 },
+      "note": "Crisp rectangular bronze-outlined button reading Let's Connect"
+    },
+    {
+      "id": "header-rule",
+      "kind": "chrome",
+      "pixelBox": { "x": 0, "y": 84, "w": 1376, "h": 6 },
+      "note": "Full-width muted bronze hairline divider under header navigation"
+    },
+    {
+      "id": "drafting-ruler",
+      "kind": "chrome",
+      "pixelBox": { "x": 0, "y": 90, "w": 28, "h": 576 },
+      "codeDrawn": true,
+      "note": "Left-edge vertical architectural coordinate tick marks in muted bronze on deep charcoal"
+    },
+    {
+      "id": "hero-headline",
+      "kind": "text",
+      "pixelBox": { "x": 110, "y": 190, "w": 564, "h": 170 },
+      "note": "Oversized warm-ivory editorial serif headline reading Building More Than Homes."
+    },
+    {
+      "id": "hero-subcopy",
+      "kind": "text",
+      "pixelBox": { "x": 112, "y": 370, "w": 458, "h": 50 },
+      "note": "Supporting sans-serif paragraph: Creating thoughtfully designed spaces and communities across Mumbai for generations to come."
+    },
+    {
+      "id": "hero-cta-primary",
+      "kind": "control",
+      "pixelBox": { "x": 112, "y": 442, "w": 248, "h": 48 },
+      "note": "Warm-ivory rectangular primary button reading Explore Our Developments"
+    },
+    {
+      "id": "hero-cta-secondary",
+      "kind": "control",
+      "pixelBox": { "x": 380, "y": 452, "w": 206, "h": 28 },
+      "note": "Secondary action text link with bronze underline reading Discover HUM Developers"
+    },
+    {
+      "id": "hero-stats-rule",
+      "kind": "chrome",
+      "pixelBox": { "x": 112, "y": 574, "w": 365, "h": 4 },
+      "note": "Muted bronze hairline rule above inline developer metrics"
+    },
+    {
+      "id": "hero-stats",
+      "kind": "text",
+      "pixelBox": { "x": 112, "y": 594, "w": 365, "h": 28 },
+      "note": "Tabular inline developer metrics: 20+ Years / 4 Developments / 500+ Families"
+    },
+    {
+      "id": "mullion-1",
+      "kind": "chrome",
+      "pixelBox": { "x": 676, "y": 90, "w": 8, "h": 530 },
+      "note": "Vertical brushed-bronze architectural mullion framing left edge of tower bay 1"
+    },
+    {
+      "id": "tower-bay-1",
+      "kind": "plate",
+      "bleed": true,
+      "pixelBox": { "x": 686, "y": 90, "w": 218, "h": 530 },
+      "note": "Full architectural dusk visualization of a contemporary Mumbai luxury residential tower with illuminated balconies and landscaped podium"
+    },
+    {
+      "id": "mullion-2",
+      "kind": "chrome",
+      "pixelBox": { "x": 906, "y": 90, "w": 8, "h": 530 },
+      "note": "Vertical brushed-bronze architectural mullion separating tower bay 1 and bay 2"
+    },
+    {
+      "id": "tower-bay-2",
+      "kind": "plate",
+      "bleed": true,
+      "pixelBox": { "x": 915, "y": 90, "w": 218, "h": 530 },
+      "note": "Full architectural twilight visualization of a tall contemporary stone-and-glass Mumbai residential tower with vertical facade fins and podium garden"
+    },
+    {
+      "id": "mullion-3",
+      "kind": "chrome",
+      "pixelBox": { "x": 1136, "y": 90, "w": 8, "h": 530 },
+      "note": "Vertical brushed-bronze architectural mullion separating tower bay 2 and bay 3"
+    },
+    {
+      "id": "tower-bay-3",
+      "kind": "plate",
+      "bleed": true,
+      "pixelBox": { "x": 1144, "y": 90, "w": 232, "h": 530 },
+      "note": "Full architectural golden-hour visualization of a slender Mumbai high-rise residential tower with warm stone fins and landscaped base"
+    },
+    {
+      "id": "hero-bottom-rule",
+      "kind": "chrome",
+      "pixelBox": { "x": 0, "y": 668, "w": 1376, "h": 8 },
+      "note": "Sharp muted bronze horizontal divider between charcoal hero and warm ivory section"
+    },
+    {
+      "id": "trust-heading",
+      "kind": "text",
+      "pixelBox": { "x": 112, "y": 716, "w": 368, "h": 48 },
+      "note": "Deep charcoal editorial serif heading reading An Approach Built on Trust."
+    },
+    {
+      "id": "presence-strip-label",
+      "kind": "control",
+      "pixelBox": { "x": 584, "y": 718, "w": 296, "h": 50 },
+      "note": "Deep charcoal architectural bar label reading Kandivali West · Borivali West"
+    },
+    {
+      "id": "presence-strip-preview",
+      "kind": "image",
+      "bleed": true,
+      "pixelBox": { "x": 880, "y": 718, "w": 430, "h": 50 },
+      "note": "Architectural residential tower exterior preview peeking at the top of the lower presence band"
+    }
+  ]
+}

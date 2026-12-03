@@ -1,0 +1,265 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+@font-face {
+  font-family: 'Charis SIL';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/charis-sil-400-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Charis SIL';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/charis-sil-400-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Charis SIL';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/charis-sil-700-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Charis SIL';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/charis-sil-700-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Vend Sans';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('/fonts/vend-sans-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Vend Sans';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('/fonts/vend-sans-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-basalt);
+  color: var(--color-ink-dark);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-ivory);
+  color: var(--color-ink-dark);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  overflow-x: clip;
+  caret-color: var(--color-bronze);
+}
+
+::selection {
+  background-color: var(--color-bronze);
+  color: var(--color-basalt);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-basalt);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-bronze-dim);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-bronze);
+  outline-offset: 2px;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.font-sans-ui {
+  font-family: var(--font-sans);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Press feedback & interactive links (exact properties, never `all`) */
+.btn-press {
+  transition:
+    transform var(--dur-press) var(--ease-out),
+    background-color var(--dur-ui) ease,
+    color var(--dur-ui) ease,
+    border-color var(--dur-ui) ease;
+}
+
+.btn-press:active {
+  transform: scale(0.97);
+}
+
+.link-underline {
+  text-decoration: underline;
+  text-decoration-color: var(--color-bronze);
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1px;
+  transition: color var(--dur-ui) ease, text-decoration-color var(--dur-ui) ease;
+}
+
+/* Nav link sliding architectural rule */
+.nav-link-rule {
+  position: relative;
+}
+
+.nav-link-rule::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 1px;
+  background-color: var(--color-bronze);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--dur-ui) var(--ease-out);
+}
+
+.nav-link-rule[data-active='true']::after {
+  transform: scaleX(1);
+}
+
+/* Predetermined hero compositor entrances */
+@keyframes heroRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroShutter {
+  from {
+    clip-path: polygon(0 100%, 100% 90%, 100% 100%, 0 100%);
+  }
+  to {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+}
+
+.hero-enter {
+  animation: heroRise 620ms var(--ease-out) both;
+}
+
+.hero-enter-1 { animation-delay: 0ms; }
+.hero-enter-2 { animation-delay: 55ms; }
+.hero-enter-3 { animation-delay: 95ms; }
+.hero-enter-4 { animation-delay: 130ms; }
+
+.hero-shutter {
+  animation: heroShutter 820ms var(--ease-out) both;
+}
+
+.hero-shutter-1 { animation-delay: 0ms; }
+.hero-shutter-2 { animation-delay: 60ms; }
+.hero-shutter-3 { animation-delay: 110ms; }
+
+/* Gate hover-only motion behind fine pointers, under 300ms UI ceiling */
+@media (hover: hover) and (pointer: fine) {
+  .plate-zoom {
+    transition: transform 260ms var(--ease-out);
+  }
+  .plate-card:hover .plate-zoom {
+    transform: scale(1.04);
+  }
+  .arrow-shift {
+    transition: transform var(--dur-ui) var(--ease-out);
+  }
+  .group:hover .arrow-shift {
+    transform: translateX(4px);
+  }
+  .nav-link-rule:hover::after {
+    transform: scaleX(1);
+  }
+  .bay-caption {
+    opacity: 0;
+    transform: translateY(8px);
+    transition:
+      opacity var(--dur-ui) var(--ease-out),
+      transform var(--dur-ui) var(--ease-out);
+  }
+  .plate-card:hover .bay-caption {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Reduced motion: gentler opacity transitions, zero spatial displacement */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .btn-press:active {
+    transform: none;
+  }
+  .hero-enter,
+  .hero-shutter {
+    animation: none;
+  }
+  .nav-link-rule::after {
+    transition: opacity var(--dur-ui) ease;
+    transform: scaleX(1);
+    opacity: 0;
+  }
+  .nav-link-rule[data-active='true']::after {
+    opacity: 1;
+  }
+  .plate-zoom,
+  .arrow-shift,
+  .bay-caption {
+    transition: opacity var(--dur-ui) ease;
+  }
+  .bay-caption {
+    transform: none;
+  }
+  .plate-card:hover .plate-zoom,
+  .group:hover .arrow-shift,
+  .plate-card:hover .bay-caption {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) and (hover: hover) and (pointer: fine) {
+  .nav-link-rule:hover::after {
+    opacity: 1;
+  }
+  .plate-card:hover .bay-caption {
+    opacity: 1;
+  }
+}
