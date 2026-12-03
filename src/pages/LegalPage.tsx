@@ -12,7 +12,7 @@ export default function LegalPage({ kind }: LegalPageProps) {
   return (
     <section className="bg-[#F5F1E8] pt-36 pb-24 text-[#141311]">
       <SeoHead
-        title={`${title} | HUM Developers`}
+        title={`${title} | HM Developers`}
         description={`${title} for ${BRAND.name} (${BRAND.website}).`}
         canonicalPath={isPrivacy ? '/privacy-policy' : '/terms'}
       />

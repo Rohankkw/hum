@@ -18,8 +18,8 @@ export interface PhilosophyPillar {
 }
 
 export const BRAND = {
-  name: 'HUM Developers',
-  shortName: 'HUM',
+  name: 'HM Developers',
+  shortName: 'HM',
   website: 'https://humdeveloper.in/',
   city: 'Mumbai, Maharashtra, India',
   regionSummary: 'Mumbai Western Suburbs',
@@ -63,7 +63,7 @@ export const ACHIEVEMENTS: AchievementStat[] = [
     target: 500,
     suffix: '+',
     label: 'Happy Families',
-    context: 'Homeowners entrusting HUM Developers with generational addresses.',
+    context: 'Homeowners entrusting HM Developers with generational addresses.',
   },
 ];
 

@@ -18,8 +18,8 @@ export default function AboutPage() {
   return (
     <div ref={pageRef}>
       <SeoHead
-        title="About Us | HUM Developers — Mumbai Real Estate Development Group"
-        description="Discover HUM Developers: 20+ years of residential development experience in Mumbai, 4 projects across Kandivali West and Borivali West, and 500+ happy families."
+        title="About Us | HM Developers — Mumbai Real Estate Development Group"
+        description="Discover HM Developers: 20+ years of residential development experience in Mumbai, 4 projects across Kandivali West and Borivali West, and 500+ happy families."
         canonicalPath="/about"
       />
 
@@ -29,7 +29,7 @@ export default function AboutPage() {
             An Approach Built on Trust. A Legacy Built on Quality.
           </h1>
           <p className="mt-6 max-w-[58ch] text-base sm:text-lg leading-relaxed text-[#C8C1B4]">
-            HUM Developers is an established Mumbai real estate development group focused on
+            HM Developers is an established Mumbai real estate development group focused on
             thoughtfully planned residential communities across the Western Suburbs. Our work
             unites structural reliability, functional home layouts, and long-term accountability to
             homeowners.

@@ -24,8 +24,8 @@ export default function HomePage() {
   return (
     <div ref={pageRef}>
       <SeoHead
-        title="HUM Developers | Building Thoughtful Residential Communities in Mumbai"
-        description="HUM Developers is a Mumbai real estate development group with 20+ years of experience, 4 residential projects across Kandivali West & Borivali West, and 500+ happy families."
+        title="HM Developers | Building Thoughtful Residential Communities in Mumbai"
+        description="HM Developers is a Mumbai real estate development group with 20+ years of experience, 4 residential projects across Kandivali West & Borivali West, and 500+ happy families."
         canonicalPath="/"
       />
       <HeroSection />

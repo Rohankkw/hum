@@ -247,7 +247,7 @@ export function ArchitecturalMassingCanvas() {
       <div
         ref={containerRef}
         className="flex-1 min-h-[260px] w-full"
-        aria-label="Interactive 3D architectural massing study of HUM Developers residential volumes"
+        aria-label="Interactive 3D architectural massing study of HM Developers residential volumes"
       />
       <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#B08D57]/25 bg-[#141311]/95 px-4 py-2.5 text-[11px] tracking-[0.12em] text-[#C8C1B4] uppercase">
         <span>Massing Study</span>

@@ -47,8 +47,8 @@ export function EnquiryForm({
 
   const selectedProjectName =
     form.projectSlug === 'portfolio-general'
-      ? 'HUM Developers Residential Portfolio'
-      : PROJECTS.find((p) => p.slug === form.projectSlug)?.name ?? 'HUM Developers';
+      ? 'HM Developers Residential Portfolio'
+      : PROJECTS.find((p) => p.slug === form.projectSlug)?.name ?? 'HM Developers';
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
@@ -64,10 +64,10 @@ export function EnquiryForm({
 
     // Frontend-only submission: persist enquiry receipt locally and provide instant WhatsApp & Email dispatch.
     try {
-      const referenceId = `HUM-${Date.now().toString(36).toUpperCase().slice(-6)}`;
-      const existing = JSON.parse(localStorage.getItem('hum_enquiries') || '[]');
+      const referenceId = `HM-${Date.now().toString(36).toUpperCase().slice(-6)}`;
+      const existing = JSON.parse(localStorage.getItem('hm_enquiries') || '[]');
       localStorage.setItem(
-        'hum_enquiries',
+        'hm_enquiries',
         JSON.stringify([
           { ...form, projectName: selectedProjectName, referenceId, createdAt: new Date().toISOString() },
           ...existing.slice(0, 9),
@@ -327,7 +327,7 @@ export function EnquiryForm({
             className="mt-0.5 h-4 w-4 accent-[#B08D57]"
           />
           <span>
-            I authorize HUM Developers and its sales desk to contact me via phone, WhatsApp, or email
+            I authorize HM Developers and its sales desk to contact me via phone, WhatsApp, or email
             regarding residential developments.
           </span>
         </label>

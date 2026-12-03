@@ -22,8 +22,8 @@ export default function ProjectDetailPage() {
     return (
       <section className="bg-[#F5F1E8] pt-36 pb-28 text-[#141311]">
         <SeoHead
-          title="Development Not Found | HUM Developers"
-          description="Explore HUM Developers' residential portfolio across Kandivali West and Borivali West, Mumbai."
+          title="Development Not Found | HM Developers"
+          description="Explore HM Developers' residential portfolio across Kandivali West and Borivali West, Mumbai."
           canonicalPath="/developments"
         />
         <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14">
@@ -49,8 +49,8 @@ export default function ProjectDetailPage() {
   return (
     <div ref={pageRef}>
       <SeoHead
-        title={`${project.name} — ${project.location} | HUM Developers`}
-        description={`${project.name} by HUM Developers in ${project.location}, Mumbai. Available configurations: ${project.configurations.join(', ')}.`}
+        title={`${project.name} — ${project.location} | HM Developers`}
+        description={`${project.name} by HM Developers in ${project.location}, Mumbai. Available configurations: ${project.configurations.join(', ')}.`}
         canonicalPath={`/projects/${project.slug}`}
       />
 
@@ -62,7 +62,7 @@ export default function ProjectDetailPage() {
             className="inline-flex items-center gap-2 text-xs tracking-[0.14em] text-[#B08D57] uppercase hover:text-[#F6EEE1]"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
-            <span>All HUM Developments</span>
+            <span>All HM Developments</span>
           </Link>
 
           <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
@@ -213,7 +213,7 @@ export default function ProjectDetailPage() {
               </h2>
               <p className="text-base leading-relaxed text-[#C8C1B4]">
                 Request floor plan brochures, configuration availability ({project.configurations.join(', ')}),
-                or schedule a private site walkthrough with the HUM Developers team.
+                or schedule a private site walkthrough with the HM Developers team.
               </p>
 
               <div className="flex flex-wrap gap-3 pt-2">
@@ -247,7 +247,7 @@ export default function ProjectDetailPage() {
       <section className="bg-[#F5F1E8] text-[#141311] py-16">
         <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14">
           <h2 className="font-display text-2xl sm:text-3xl text-[#141311]">
-            More From the HUM Developers Portfolio
+            More From the HM Developers Portfolio
           </h2>
           <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
             {otherProjects.map((item) => (

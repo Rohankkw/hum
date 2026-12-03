@@ -66,13 +66,13 @@ export function buildWhatsAppUrl(
       : intent === 'callback'
         ? 'request a callback'
         : 'request details';
-  const greeting = senderName ? `Hello HUM Developers, I am ${senderName.trim()}.` : 'Hello HUM Developers,';
+  const greeting = senderName ? `Hello HM Developers, I am ${senderName.trim()}.` : 'Hello HM Developers,';
   const text = `${greeting} I would like to ${actionLabel} regarding ${projectName}.`;
   return `https://wa.me/${BRAND.whatsappNumber}?text=${encodeURIComponent(text)}`;
 }
 
 export function buildMailtoUrl(payload: EnquiryPayload, projectName: string): string {
-  const subject = `[HUM Developers Enquiry] ${payload.intent.toUpperCase()} — ${projectName}`;
+  const subject = `[HM Developers Enquiry] ${payload.intent.toUpperCase()} — ${projectName}`;
   const body = [
     `Name: ${payload.fullName.trim()}`,
     `Phone: ${payload.phone.trim()}`,

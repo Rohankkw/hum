@@ -84,12 +84,12 @@ export function Navbar() {
         <Link
           to="/"
           className="flex items-center gap-3 text-[#F6EEE1] focus-visible:outline-[#B08D57]"
-          aria-label="HUM Developers Home"
+          aria-label="HM Developers Home"
         >
           <BrandMonogram className="h-10 w-9 shrink-0" />
           <span className="flex flex-col leading-none">
             <span className="font-display text-lg tracking-[0.08em] text-[#F6EEE1]">
-              HUM
+              HM
             </span>
             <span className="text-[10px] tracking-[0.26em] text-[#C8C1B4] uppercase mt-1">
               Developers

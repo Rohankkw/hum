@@ -17,7 +17,7 @@ export function Footer() {
               <BrandMonogram className="h-10 w-9" />
               <span className="flex flex-col leading-none">
                 <span className="font-display text-lg tracking-[0.08em] text-[#F6EEE1]">
-                  HUM
+                  HM
                 </span>
                 <span className="mt-1 text-[10px] tracking-[0.26em] text-[#C8C1B4] uppercase">
                   Developers
@@ -150,7 +150,7 @@ export function Footer() {
             Disclaimer: Architectural visualizations and renders displayed on this corporate portfolio
             website are artistic representations intended to convey design character. Official
             project specifications, MahaRERA registrations, floor plans, and statutory disclosures
-            are furnished on each project&apos;s official microsite and at the HUM Developers sales
+            are furnished on each project&apos;s official microsite and at the HM Developers sales
             office upon enquiry.
           </p>
           <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-[#C8C1B4]/80">

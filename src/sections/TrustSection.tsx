@@ -67,7 +67,7 @@ export function TrustSection() {
             <p className="max-w-[54ch] text-base leading-relaxed text-[#4B4740]">
               Trust in residential real estate is earned slowly—through transparent guidance before
               purchase, dependable construction on site, and responsive stewardship after families
-              receive their keys. More than 500 households form the living foundation of HUM
+              receive their keys. More than 500 households form the living foundation of HM
               Developers.
             </p>
           </div>

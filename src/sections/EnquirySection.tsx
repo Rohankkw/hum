@@ -41,7 +41,7 @@ export function EnquirySection() {
               </MagneticWrap>
               <MagneticWrap>
                 <a
-                  href={buildWhatsAppUrl('HUM Developers Residential Portfolio', 'site-visit')}
+                  href={buildWhatsAppUrl('HM Developers Residential Portfolio', 'site-visit')}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-press inline-flex items-center gap-2 bg-[#B08D57] px-5 py-3 text-sm font-medium text-[#141311] hover:bg-[#c5a16a]"
@@ -87,7 +87,7 @@ export function EnquirySection() {
             className="lg:col-span-7 border border-[#B08D57]/35 bg-[#191714] p-6 sm:p-10"
           >
             <h3 className="font-display text-2xl text-[#F6EEE1] mb-6">
-              Connect With HUM Developers
+              Connect With HM Developers
             </h3>
             <EnquiryForm />
           </div>

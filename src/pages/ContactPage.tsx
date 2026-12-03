@@ -5,8 +5,8 @@ export default function ContactPage() {
   return (
     <div>
       <SeoHead
-        title="Contact & Site Visit | HUM Developers Mumbai"
-        description="Schedule a site visit or request a callback with HUM Developers at +91 9372090514 or info@mumbai-sales-office.com."
+        title="Contact & Site Visit | HM Developers Mumbai"
+        description="Schedule a site visit or request a callback with HM Developers at +91 9372090514 or info@mumbai-sales-office.com."
         canonicalPath="/contact"
       />
 

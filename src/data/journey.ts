@@ -13,21 +13,21 @@ export const JOURNEY_CHAPTERS: JourneyChapter[] = [
     chapterCode: 'Phase I',
     title: 'Foundation of Craft & Integrity',
     summary:
-      'HUM Developers began with a straightforward commitment: build residential structures in Mumbai that families can depend on for decades.',
+      'HM Developers began with a straightforward commitment: build residential structures in Mumbai that families can depend on for decades.',
   },
   {
     id: 'kandivali-roots',
     chapterCode: 'Phase II',
     title: 'Deepening Roots in Kandivali West',
     summary:
-      'Establishing enduring residential landmarks in Kandivali West through HUM GS Heights and HUM Emerald Heights across diverse 1 to 3 BHK needs.',
+      'Establishing enduring residential landmarks in Kandivali West through HM GS Heights and HM Emerald Heights across diverse 1 to 3 BHK needs.',
   },
   {
     id: 'borivali-expansion',
     chapterCode: 'Phase III',
     title: 'Expanding Across Borivali West',
     summary:
-      'Extending the group portfolio into Borivali West with HUM Gagansagar and HUM Sapphire, serving upgrading households across the Western Suburbs.',
+      'Extending the group portfolio into Borivali West with HM Gagansagar and HM Sapphire, serving upgrading households across the Western Suburbs.',
   },
   {
     id: 'community-stewardship',

@@ -1,6 +1,6 @@
 ---
-name: HUM Developers
-description: Elevation Curtain & Brass Index design system for HUM Developers Mumbai residential portfolio
+name: HM Developers
+description: Elevation Curtain & Brass Index design system for HM Developers Mumbai residential portfolio
 colors:
   basalt: "#141311"
   basalt-soft: "#1d1b18"
@@ -96,13 +96,13 @@ components:
     padding: "12px 16px"
 ---
 
-# Design System: HUM Developers
+# Design System: HM Developers
 
 ## Overview
 
 **Creative North Star: "Elevation Curtain & Brass Index"**
 
-HUM Developers' digital system translates contemporary residential architecture into alternating planes of matte charcoal basalt and warm ivory rag paper, joined by fine brushed-bronze rules and sharp rectangular geometry. Rather than presenting real estate listings as generic rounded cards or gradient hero banners, the interface reads like an architectural elevation directory: calm typography, full-bleed dusk and daylight building renders, and disciplined hairline tables that prioritize clarity and trust.
+HM Developers' digital system translates contemporary residential architecture into alternating planes of matte charcoal basalt and warm ivory rag paper, joined by fine brushed-bronze rules and sharp rectangular geometry. Rather than presenting real estate listings as generic rounded cards or gradient hero banners, the interface reads like an architectural elevation directory: calm typography, full-bleed dusk and daylight building renders, and disciplined hairline tables that prioritize clarity and trust.
 
 The system deliberately rejects rounded card templates, neon accents, decorative glassmorphism, gradient text, and fabricated eyebrow kickers above section headings.
 

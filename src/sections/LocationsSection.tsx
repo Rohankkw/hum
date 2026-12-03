@@ -131,7 +131,7 @@ export function LocationsSection() {
                 viewBox="0 0 560 440"
                 fill="none"
                 role="img"
-                aria-label="Schematic architectural survey of HUM Developers presence across Borivali West and Kandivali West"
+                aria-label="Schematic architectural survey of HM Developers presence across Borivali West and Kandivali West"
                 className="mt-6 w-full h-auto"
               >
                 {[70, 150, 230, 310, 390].map((y) => (
@@ -213,10 +213,10 @@ export function LocationsSection() {
                     Borivali West
                   </text>
                   <text x="150" y="128" fill="#C8C1B4" fontSize="11">
-                    HUM Gagansagar (1, 2 &amp; 3 BHK)
+                    HM Gagansagar (1, 2 &amp; 3 BHK)
                   </text>
                   <text x="150" y="148" fill="#C8C1B4" fontSize="11">
-                    HUM Sapphire (2 &amp; 3 BHK)
+                    HM Sapphire (2 &amp; 3 BHK)
                   </text>
                 </g>
 
@@ -240,10 +240,10 @@ export function LocationsSection() {
                     Kandivali West
                   </text>
                   <text x="168" y="292" fill="#C8C1B4" fontSize="11">
-                    HUM GS Heights (1, 2 &amp; 3 BHK)
+                    HM GS Heights (1, 2 &amp; 3 BHK)
                   </text>
                   <text x="168" y="312" fill="#C8C1B4" fontSize="11">
-                    HUM Emerald Heights (1–3 BHK)
+                    HM Emerald Heights (1–3 BHK)
                   </text>
                 </g>
               </svg>

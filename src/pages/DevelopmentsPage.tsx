@@ -32,8 +32,8 @@ export default function DevelopmentsPage() {
   return (
     <div ref={pageRef}>
       <SeoHead
-        title="Our Developments | HUM Developers Residential Portfolio in Mumbai"
-        description="Explore HUM GS Heights, HUM Emerald Heights, HUM Gagansagar, and HUM Sapphire across Kandivali West and Borivali West, Mumbai."
+        title="Our Developments | HM Developers Residential Portfolio in Mumbai"
+        description="Explore HM GS Heights, HM Emerald Heights, HM Gagansagar, and HM Sapphire across Kandivali West and Borivali West, Mumbai."
         canonicalPath="/developments"
       />
 
@@ -44,7 +44,7 @@ export default function DevelopmentsPage() {
           </h1>
           <p className="mt-5 max-w-[56ch] text-base sm:text-lg leading-relaxed text-[#C8C1B4]">
             A unified portfolio of residential developments across Kandivali West and Borivali West,
-            offering 1, 2, 2.5 &amp; 3 BHK homes backed by HUM Developers.
+            offering 1, 2, 2.5 &amp; 3 BHK homes backed by HM Developers.
           </p>
 
           {/* Architectural Filter Strip */}

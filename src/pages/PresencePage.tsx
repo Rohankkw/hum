@@ -6,8 +6,8 @@ export default function PresencePage() {
   return (
     <div>
       <SeoHead
-        title="Our Presence | Kandivali West & Borivali West — HUM Developers"
-        description="Explore HUM Developers' residential footprint across Kandivali West and Borivali West in Mumbai's Western Suburbs."
+        title="Our Presence | Kandivali West & Borivali West — HM Developers"
+        description="Explore HM Developers' residential footprint across Kandivali West and Borivali West in Mumbai's Western Suburbs."
         canonicalPath="/presence"
       />
 

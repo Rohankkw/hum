@@ -135,7 +135,7 @@ export function IntroSection() {
             <div className="lg:col-span-5 flex flex-col justify-between space-y-8">
               <div>
                 <p className="text-base sm:text-lg leading-[1.65] text-[#141311]">
-                  HUM Developers is an established Mumbai real estate development group dedicated to
+                  HM Developers is an established Mumbai real estate development group dedicated to
                   crafting residential addresses that stand the test of daily family life across the
                   Western Suburbs.
                 </p>
@@ -198,7 +198,7 @@ export function IntroSection() {
                   to="/about"
                   className="group inline-flex items-center gap-2 text-sm font-medium text-[#141311] link-underline hover:text-[#735830]"
                 >
-                  <span>About HUM Developers</span>
+                  <span>About HM Developers</span>
                   <ArrowRight className="arrow-shift h-4 w-4 text-[#735830]" />
                 </Link>
 

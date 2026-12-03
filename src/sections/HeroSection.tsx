@@ -12,31 +12,31 @@ gsap.registerPlugin(ScrollTrigger);
 
 const HERO_BAYS = [
   {
-    slug: 'hum-gs-heights',
-    name: 'HUM GS Heights',
+    slug: 'hm-gs-heights',
+    name: 'HM GS Heights',
     location: 'Kandivali West',
     image: '/images/plates/tower-bay-1.png',
-    alt: 'HUM GS Heights architectural dusk tower visualization',
+    alt: 'HM GS Heights architectural dusk tower visualization',
     shutterClass: 'hero-shutter-1',
     shift: 3.5,
     scaleEnd: 1.04,
   },
   {
-    slug: 'hum-emerald-heights',
-    name: 'HUM Emerald Heights',
+    slug: 'hm-emerald-heights',
+    name: 'HM Emerald Heights',
     location: 'Kandivali West',
     image: '/images/plates/tower-bay-2.png',
-    alt: 'HUM Emerald Heights architectural twilight tower visualization',
+    alt: 'HM Emerald Heights architectural twilight tower visualization',
     shutterClass: 'hero-shutter-2',
     shift: 6.5,
     scaleEnd: 1.07,
   },
   {
-    slug: 'hum-gagansagar',
-    name: 'HUM Gagansagar',
+    slug: 'hm-gagansagar',
+    name: 'HM Gagansagar',
     location: 'Borivali West',
     image: '/images/plates/tower-bay-3.png',
-    alt: 'HUM Gagansagar golden-hour architectural tower visualization',
+    alt: 'HM Gagansagar golden-hour architectural tower visualization',
     shutterClass: 'hero-shutter-3',
     shift: 4.5,
     scaleEnd: 1.05,
@@ -116,7 +116,7 @@ export function HeroSection() {
   return (
     <section
       ref={heroRef}
-      aria-label="HUM Developers Overview"
+      aria-label="HM Developers Overview"
       className="relative overflow-hidden bg-[#141311] pt-20 text-[#F6EEE1] border-b-2 border-[#B08D57]"
     >
       <div className="mx-auto flex max-w-[1440px] flex-col lg:h-[calc(92vh-5rem)] lg:min-h-[600px] lg:max-h-[780px] lg:flex-row">
@@ -156,7 +156,7 @@ export function HeroSection() {
                 onClick={() => scrollToSection('introduction')}
                 className="link-underline text-sm tracking-[0.01em] text-[#F6EEE1]/90 hover:text-[#B08D57] cursor-pointer"
               >
-                Discover HUM Developers
+                Discover HM Developers
               </button>
             </div>
           </div>
